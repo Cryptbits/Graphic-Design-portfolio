@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Benard Idoko | Graphic Designer | AI Creative Specialist</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:#f5f5f5;
+    line-height:1.6;
+}
+
+/* LAYOUT */
+.container{
+    width:92%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:
+        radial-gradient(circle at top, #111 0%, #050505 60%);
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:3.8rem;
+    font-weight:800;
+    letter-spacing:-1px;
+}
+
+.hero span{
+    color:#d4af37;
+}
+
+.hero h2{
+    margin-top:10px;
+    font-weight:500;
+    color:#cfcfcf;
+}
+
+.hero p{
+    max-width:720px;
+    margin:20px auto;
+    color:#9a9a9a;
+}
+
+/* CTA BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    border-radius:999px;
+    background:transparent;
+    border:1px solid #d4af37;
+    color:#d4af37;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+.btn:hover{
+    background:#d4af37;
+    color:#000;
+    transform:translateY(-3px);
+}
+
+/* SECTIONS */
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2rem;
+    margin-bottom:45px;
+    color:#d4af37;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.02);
+    border:1px solid rgba(212,175,55,0.12);
+    padding:26px;
+    border-radius:14px;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+}
+
+.skill{
+    padding:8px 14px;
+    border:1px solid rgba(212,175,55,0.25);
+    border-radius:999px;
+    color:#d4af37;
+    font-size:0.9rem;
+}
+
+/* ===== PREMIUM PROJECT BUTTON GRID ===== */
+
+.portfolio-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:14px;
+}
+
+.project-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 14px;
+    border-radius:12px;
+    text-decoration:none;
+    color:#d4af37;
+    border:1px solid rgba(212,175,55,0.2);
+    background:linear-gradient(145deg, rgba(212,175,55,0.06), rgba(0,0,0,0.3));
+    transition:.25s ease;
+    font-weight:500;
+    letter-spacing:0.6px;
+}
+
+.project-btn:hover{
+    transform:translateY(-5px);
+    background:rgba(212,175,55,0.12);
+    border-color:#d4af37;
+    box-shadow:0 12px 30px rgba(212,175,55,0.08);
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+    color:#aaa;
+}
+
+.contact p{
+    margin:6px 0;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid rgba(212,175,55,0.15);
+    color:#777;
+    font-size:0.9rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{font-size:2.6rem;}
+    .about{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+    <h1>Benard <span>Idoko</span></h1>
+    <h2>Graphic Designer & AI Creative Specialist</h2>
+    <p>
+        I design high impact visuals using AI systems and modern design tools to help brands
+        communicate, convert, and stand out in digital spaces.
+    </p>
+    <a href="#portfolio" class="btn">View Work</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section>
+<div class="container">
+<h2 class="section-title">About</h2>
+
+<div class="about">
+<div class="card">
+<p>
+Creative designer focused on branding, marketing visuals, and AI-generated content systems.
+I combine traditional design thinking with modern AI workflows for fast, high quality output.
+</p>
+</div>
+
+<div class="card">
+<p>
+Specialized in scalable visual systems for social media, advertising, and digital branding using
+tools like Canva Pro, Photoshop, and AI creative engines.
+</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section>
+<div class="container">
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+<div class="skill">Canva Pro</div>
+<div class="skill">Higgsfield AI</div>
+<div class="skill">Photoshop</div>
+<div class="skill">Illustrator</div>
+<div class="skill">Figma</div>
+<div class="skill">Brand Identity</div>
+<div class="skill">AI Image Generation</div>
+<div class="skill">Marketing Design</div>
+<div class="skill">Social Media Design</div>
+<div class="skill">Creative Direction</div>
+</div>
+
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+<div class="container">
+<h2 class="section-title">Featured Work</h2>
+
+<div class="portfolio-grid">
+
+<a class="project-btn" href="https://x.com/cryptartisan/status/2011734938232766636" target="_blank">Project 01</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/2011458004928151770" target="_blank">Project 02</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/2011081784096665830" target="_blank">Project 03</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1888333211023077400" target="_blank">Project 04</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1913722653866594715" target="_blank">Project 05</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1892543709725487194" target="_blank">Project 06</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1887858785080774843" target="_blank">Project 07</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1863609074329211220" target="_blank">Project 08</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1860001494432657664" target="_blank">Project 09</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1862431499045261752" target="_blank">Project 10</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1854184436910231587" target="_blank">Project 11</a>
+<a class="project-btn" href="https://x.com/cryptartisan/status/1847324149108130300" target="_blank">Project 12</a>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+<div class="container">
+<h2 class="section-title">Contact</h2>
+<p>benardidokocr7@gmail.com</p>
+<p>+234 815 289 8679</p>
+<p>Abuja, Nigeria</p>
+</div>
+</section>
+
+<footer>
+© 2026 Benard Idoko — Graphic Designer | AI Creative Specialist
+</footer>
+
+</body>
+</html>
