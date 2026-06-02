@@ -19,6 +19,7 @@ body{
     background:#050505;
     color:#f5f5f5;
     line-height:1.6;
+    overflow-x:hidden;
 }
 
 /* LAYOUT */
@@ -38,6 +39,20 @@ body{
     background:
         radial-gradient(circle at top, #111 0%, #050505 60%);
     padding:60px 20px;
+    animation: heroIntro 1.4s ease forwards;
+}
+
+@keyframes heroIntro{
+    from{
+        opacity:0;
+        transform: scale(1.05);
+        filter: blur(12px);
+    }
+    to{
+        opacity:1;
+        transform: scale(1);
+        filter: blur(0);
+    }
 }
 
 .hero h1{
@@ -48,6 +63,7 @@ body{
 
 .hero span{
     color:#d4af37;
+    text-shadow:0 0 20px rgba(212,175,55,0.25);
 }
 
 .hero h2{
@@ -74,6 +90,23 @@ body{
     text-decoration:none;
     transition:.3s;
     font-weight:500;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:120%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(212,175,55,0.25),transparent);
+    transition:0.6s;
+}
+
+.btn:hover::before{
+    left:120%;
 }
 
 .btn:hover{
@@ -85,6 +118,14 @@ body{
 /* SECTIONS */
 section{
     padding:90px 0;
+    opacity:0;
+    transform:translateY(40px);
+    transition:1s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+section.show{
+    opacity:1;
+    transform:translateY(0);
 }
 
 .section-title{
@@ -108,6 +149,12 @@ section{
     border:1px solid rgba(212,175,55,0.12);
     padding:26px;
     border-radius:14px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#d4af37;
 }
 
 /* SKILLS */
@@ -124,9 +171,14 @@ section{
     border-radius:999px;
     color:#d4af37;
     font-size:0.9rem;
+    transition:.3s;
 }
 
-/* ===== PREMIUM PROJECT BUTTON GRID ===== */
+.skill:hover{
+    transform:scale(1.05);
+}
+
+/* ===== PORTFOLIO BUTTON GRID ===== */
 
 .portfolio-grid{
     display:grid;
@@ -143,27 +195,53 @@ section{
     text-decoration:none;
     color:#d4af37;
     border:1px solid rgba(212,175,55,0.2);
-    background:linear-gradient(145deg, rgba(212,175,55,0.06), rgba(0,0,0,0.3));
-    transition:.25s ease;
+    background:rgba(255,255,255,0.02);
+    transition:.3s;
     font-weight:500;
     letter-spacing:0.6px;
+    position:relative;
+    overflow:hidden;
+    opacity:0;
+    transform:translateY(20px);
+    animation: popIn 0.8s ease forwards;
+}
+
+.project-btn:nth-child(n){
+    animation-delay: calc(var(--i) * 0.05s);
+}
+
+@keyframes popIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.project-btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:120%;
+    height:100%;
+    background:linear-gradient(120deg,transparent,rgba(212,175,55,0.2),transparent);
+    transition:0.6s;
+}
+
+.project-btn:hover::before{
+    left:120%;
 }
 
 .project-btn:hover{
-    transform:translateY(-5px);
-    background:rgba(212,175,55,0.12);
+    transform:translateY(-6px);
     border-color:#d4af37;
-    box-shadow:0 12px 30px rgba(212,175,55,0.08);
+    background:rgba(212,175,55,0.1);
 }
 
 /* CONTACT */
 .contact{
     text-align:center;
     color:#aaa;
-}
-
-.contact p{
-    margin:6px 0;
 }
 
 /* FOOTER */
@@ -191,7 +269,7 @@ footer{
     <h1>Benard <span>Idoko</span></h1>
     <h2>Graphic Designer & AI Creative Specialist</h2>
     <p>
-        I design high impact visuals using AI systems and modern design tools to help brands
+        I design high-impact visuals using AI systems and modern design tools to help brands
         communicate, convert, and stand out in digital spaces.
     </p>
     <a href="#portfolio" class="btn">View Work</a>
@@ -207,7 +285,7 @@ footer{
 <div class="card">
 <p>
 Creative designer focused on branding, marketing visuals, and AI-generated content systems.
-I combine traditional design thinking with modern AI workflows for fast, high quality output.
+I combine traditional design thinking with modern AI workflows for fast, high-quality output.
 </p>
 </div>
 
@@ -250,18 +328,18 @@ tools like Canva Pro, Photoshop, and AI creative engines.
 
 <div class="portfolio-grid">
 
-<a class="project-btn" href="https://x.com/cryptartisan/status/2011734938232766636" target="_blank">Project 01</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/2011458004928151770" target="_blank">Project 02</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/2011081784096665830" target="_blank">Project 03</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1888333211023077400" target="_blank">Project 04</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1913722653866594715" target="_blank">Project 05</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1892543709725487194" target="_blank">Project 06</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1887858785080774843" target="_blank">Project 07</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1863609074329211220" target="_blank">Project 08</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1860001494432657664" target="_blank">Project 09</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1862431499045261752" target="_blank">Project 10</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1854184436910231587" target="_blank">Project 11</a>
-<a class="project-btn" href="https://x.com/cryptartisan/status/1847324149108130300" target="_blank">Project 12</a>
+<a class="project-btn" style="--i:1" href="https://x.com/cryptartisan/status/2011734938232766636" target="_blank">Project 01</a>
+<a class="project-btn" style="--i:2" href="https://x.com/cryptartisan/status/2011458004928151770" target="_blank">Project 02</a>
+<a class="project-btn" style="--i:3" href="https://x.com/cryptartisan/status/2011081784096665830" target="_blank">Project 03</a>
+<a class="project-btn" style="--i:4" href="https://x.com/cryptartisan/status/1888333211023077400" target="_blank">Project 04</a>
+<a class="project-btn" style="--i:5" href="https://x.com/cryptartisan/status/1913722653866594715" target="_blank">Project 05</a>
+<a class="project-btn" style="--i:6" href="https://x.com/cryptartisan/status/1892543709725487194" target="_blank">Project 06</a>
+<a class="project-btn" style="--i:7" href="https://x.com/cryptartisan/status/1887858785080774843" target="_blank">Project 07</a>
+<a class="project-btn" style="--i:8" href="https://x.com/cryptartisan/status/1863609074329211220" target="_blank">Project 08</a>
+<a class="project-btn" style="--i:9" href="https://x.com/cryptartisan/status/1860001494432657664" target="_blank">Project 09</a>
+<a class="project-btn" style="--i:10" href="https://x.com/cryptartisan/status/1862431499045261752" target="_blank">Project 10</a>
+<a class="project-btn" style="--i:11" href="https://x.com/cryptartisan/status/1854184436910231587" target="_blank">Project 11</a>
+<a class="project-btn" style="--i:12" href="https://x.com/cryptartisan/status/1847324149108130300" target="_blank">Project 12</a>
 
 </div>
 </div>
@@ -280,6 +358,21 @@ tools like Canva Pro, Photoshop, and AI creative engines.
 <footer>
 © 2026 Benard Idoko — Graphic Designer | AI Creative Specialist
 </footer>
+
+<script>
+// SCROLL REVEAL (cinematic)
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+}, { threshold: 0.12 });
+
+sections.forEach(section => observer.observe(section));
+</script>
 
 </body>
 </html>
